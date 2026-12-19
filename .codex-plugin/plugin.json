@@ -1,0 +1,14 @@
+{
+  "name": "codex-context-hud",
+  "version": "1.0.0",
+  "description": "Live context window and token usage footer for Codex CLI.",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Codex Context HUD",
+    "shortDescription": "Live context usage in the Codex footer.",
+    "longDescription": "Displays the active model, context tokens used versus the model window, remaining percentage, and cumulative input/output tokens.",
+    "category": "Developer Tools"
+  }
+}
+

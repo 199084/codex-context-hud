@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "codex-context-hud": {
+      "command": "python3",
+      "args": ["-u", "./context_hud.py"],
+      "cwd": ".",
+      "env_vars": ["PYTHONUTF8"]
+    }
+  }
+}
+
