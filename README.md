@@ -49,5 +49,5 @@ Keep `features.tui_extensions_statusline = true`. This directory also contains `
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MITNC-1.0. See [LICENSE](LICENSE).\n\nMITNC-1.0 is a custom source-available license, not an OSI-approved Open Source license. It applies only to material the repository's copyright holders are entitled to license; third-party and upstream material remains subject to its own terms.
 

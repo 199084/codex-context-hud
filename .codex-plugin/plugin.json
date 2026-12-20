@@ -2,7 +2,7 @@
   "name": "codex-context-hud",
   "version": "1.0.0",
   "description": "Live context window and token usage footer for Codex CLI.",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Codex Context HUD",
